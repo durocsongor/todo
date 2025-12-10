@@ -10,4 +10,5 @@ export default defineConfig({
       },
     }),
   ],
+  base: 'https://github.com/durocsongor/todo.git/todo/', // <<< FONTOS: repo neve + perjel a végén
 })
